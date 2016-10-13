@@ -1,0 +1,1 @@
+First of all, we added divs to index.php for create blocks of code
