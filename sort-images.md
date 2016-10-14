@@ -10,7 +10,7 @@ Lo primero de todo fue crear un par de botones para las funcionalidades (Habrá 
 
 Y después asignamos con javascript las funciones al hacer click en los botones, la primera ordena con case sensitive que es como viene por defecto la página y la segunda con case insensitive:
 
-**_< script type="text/javascript">_**
+**_< script type="text/javascript" >_**
    **_document.getElementById("sensitive").onclick = function () {    _**
        **_location.href = "index.php";_**
    **_};_**
