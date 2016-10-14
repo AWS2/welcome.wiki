@@ -1,5 +1,3 @@
-# Sort-images
-
 En nuestra rama lo que hemos realizado ha sido la función de ordenar las imágenes por orden alfabético, con y sin case sensitive.
 
 Lo primero de todo fue crear un par de botones para las funcionalidades:
