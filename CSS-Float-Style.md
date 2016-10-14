@@ -2,9 +2,6 @@ On the one hand, we added divs to index.php for create a block of code that has 
 ******echo " div class='float' ";******
 
 On the other hand, we created a prueba.css for add the style:
-******.float ******
-******{******
-******float: left; ******
-******}******
+******.float {float: left;}******
 
 And finally we merge our branch with master branch.
