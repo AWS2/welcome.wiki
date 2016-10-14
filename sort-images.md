@@ -10,13 +10,9 @@ Lo primero de todo fue crear un par de botones para las funcionalidades:
 Y después asignamos con javascript las funciones al hacer click en los botones, la primera ordena con case sensitive que es como viene por defecto la página y la segunda con case insensitive:
 
     <script type="text/javascript">
-
        document.getElementById("sensitive").onclick = function () {
-
            location.href = "index.php";
-
        };
-
     </script>
 
     <script type="text/javascript">
@@ -37,7 +33,7 @@ Ahora solo nos queda indicar como mostrar las imágenes antes de mostrarlas por 
         **_}_**
     **_}_**
     
-    **_foreach( $imgs as $img ) {    _**
+    **_foreach( $imgs as $img ) {_**
         **_if( substr($img,-3)=="jpg" ) {_**
             **_$name = substr($img,0,-4);_**
             **_echo "<li>\n";_**
@@ -47,6 +43,6 @@ Ahora solo nos queda indicar como mostrar las imágenes antes de mostrarlas por 
             **_echo "<br /><br />\n";_**
             **_echo "</li>\n\n";_**
         **_}_**
-    **_}    _**
+    **_}_**
 **_?>_**
 **_</ul>_**
