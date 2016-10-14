@@ -16,7 +16,7 @@ Y después asignamos con javascript las funciones al hacer click en los botones,
    **_};_**
 **_< /script>_**
 
-**_< script type="text/javascript">_**
+**_< script type=" text/ javascript">_**
    **_document.getElementById("insensitive").onclick = function () {    _**
        **_location.href = "index.php?order=alpha";_**
    **_};_**
