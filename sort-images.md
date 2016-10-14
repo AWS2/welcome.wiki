@@ -23,28 +23,28 @@ Y después asignamos con javascript las funciones al hacer click en los botones,
 
 Ahora solo nos queda indicar como mostrar las imágenes antes de mostrarlas por el foreach, en caso de que hayamos seleccionado case insensitive, order será alpha y entrará en la condicion del if que realiza la ordenacion: 
 
-**_<ul>_**
-**_<?php_**
-    **_$imgs = scandir("./img",SCANDIR_SORT_ASCENDING);_**
+    <ul>
+    <?php
+       $imgs = scandir("./img",SCANDIR_SORT_ASCENDING);
     
-    **_if(isset($_GET['order'])){_**
-        **_if($_GET["order"]=="alpha"){_**
-            **_natcasesort($imgs);_**
-        **_}_**
-    **_}_**
+        if(isset($_GET['order'])){
+            if($_GET["order"]=="alpha"){
+                natcasesort($imgs);
+            }
+        }
     
-    **_foreach( $imgs as $img ) {_**
-        **_if( substr($img,-3)=="jpg" ) {_**
-            **_$name = substr($img,0,-4);_**
-            **_echo "<li>\n";_**
-            **_echo "<a href='profile/$name.html'>\n";_**
-            **_echo "<img src='img/$img' width='130'><br/>";_**
-            **_echo $name."</a>";_**
-            **_echo "<br /><br />\n";_**
-            **_echo "</li>\n\n";_**
-        **_}_**
-    **_}_**
-**_?>_**
-**_</ul>_**
+        foreach( $imgs as $img ) {
+            if( substr($img,-3)=="jpg" ) {
+                $name = substr($img,0,-4);
+                echo "<li>\n";
+                echo "<a href='profile/$name.html'>\n";
+                echo "<img src='img/$img' width='130'><br/>";
+                echo $name."</a>";
+                echo "<br /><br />\n";
+                echo "</li>\n\n";
+            }
+        }
+    ?>
+    </ul>
 
 **Daniel Mojonero y Aitor Poncelas**
