@@ -4,9 +4,8 @@ En nuestra rama lo que hemos realizado ha sido la función de ordenar las imáge
 
 Lo primero de todo fue crear un par de botones para las funcionalidades (habrá espacios a lo largo del código en las etiquetas para mostrarlas correctamente por pantalla):
 
-**_< button id="sensitive">Ordenar (case sensitive)< /button>_**
-
-**_< button id="insensitive">Ordenar (case insensitive)< /button>_**
+    < button id="sensitive">Ordenar (case sensitive)< /button>_**
+    < button id="insensitive">Ordenar (case insensitive)< /button>_**
 
 Y después asignamos con javascript las funciones al hacer click en los botones, la primera ordena con case sensitive que es como viene por defecto la página y la segunda con case insensitive:
 
