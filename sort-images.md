@@ -12,7 +12,7 @@ Y después asignamos con javascript las funciones al hacer click en los botones,
 
 **_< script type=" text / javascript" >_**
 
-**   _document.getElementById("sensitive").onclick = function () {    _**
+**   _document.getElementById("sensitive").onclick = function () {_**
 
 **       _location.href = "index.php";_**
 
@@ -21,7 +21,7 @@ Y después asignamos con javascript las funciones al hacer click en los botones,
 **_< /script>_**
 
 **_< script type=" text/ javascript">_**
-   **_document.getElementById("insensitive").onclick = function () {    _**
+   **_document.getElementById("insensitive").onclick = function () {_**
        **_location.href = "index.php?order=alpha";_**
    **_};_**
 **_< /script>_**
