@@ -46,3 +46,5 @@ Ahora solo nos queda indicar como mostrar las imágenes antes de mostrarlas por 
     **_}_**
 **_?>_**
 **_</ul>_**
+
+**Daniel Mojonero y Aitor Poncelas**
