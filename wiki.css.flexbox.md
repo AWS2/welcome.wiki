@@ -20,21 +20,15 @@ To make the modifications of the skin, we use flexbox. You can see in the css co
     height: 250px;
     }
 ```
-.container{
-	display: flex;
-	flex-wrap: wrap;
-	justify-content: space-around;
-	display: -webkit-flex;
-    width: 400px;
-    height: 250px;
-    }
-
+```css
 .item {
   width: 100px;
   height: 100px;
   margin-top: 80px;
   margin: 20px;
 }
+```
+
 
 Posteriorment vam inserta dos div que en permetien ellaçar-los amb el css per tal de que els resultat es visualitzessin:
 
