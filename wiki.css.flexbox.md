@@ -26,5 +26,5 @@ Per realitzar la modificació de la la aparença vam utilitzar el flexbox com es
 }
 
 Posteriorment vam inserta dos div que en permetien ellaçar-los amb el css per tal de que els resultat es visualitzessin:
-    \\echo '<div class="container">';
-echo '<div class="item">';
+    echo '<div class="container">';
+    echo '<div class="item">';
