@@ -56,6 +56,8 @@ Este código centra los elementos imagen en el cuerpo de la página y la propied
 
 ```
 
+Esta clase proporciona una anchura de un 22%, le da margenes a cada bloque con su foto y alinea su contenido
+en el centro
 
 ```css
 
