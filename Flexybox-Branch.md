@@ -82,12 +82,6 @@ y le da un padding interior de 5%.
 }
 ```
 
-```css
-.first {
-    -webkit-order: -1;
-    order: -1;
-}
-```
 Alinea el texto en el interior de la etiqueta h1 en el centro.
 ```css
  h1{
