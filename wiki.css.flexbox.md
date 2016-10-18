@@ -1,11 +1,11 @@
 #Welcome Wiki
-##Documentació de l'arxiu CSS-Flexbox
+##Documentation of the archive CSS-Flexbox
 
-###1- Escollir un projecte
-Vam escollir Flexbox perqué era totalment nou per a nosaltres i podiem aprendre una eina nova i poc coneguda. Era tot un repte.   
-Al començament vam trobar poca informació i no sabiem per on començar, però poc a poc vam anar trobant el camí fins a trobar el codi adient per a fer que el Flexbox fes la seva feina.
+###1- To choose a project
+We chose Flexbox because it is aboslutely new for us and we'll can learn a new skill, this skill unkonown.
+At the beginning, we don't found any information and we don't know how to start with the project, but little by little, we reach the way to find the right code to do a table flexbox
 
-###2- Modificació del codi
+###2- Code modification
 
 Per realitzar la modificació de la la aparença vam utilitzar el flexbox com es pot veure en el codi css que utilitzant alguns tags específics del codi ens permetia modificar al nostre gust el visionat de la web:
 
