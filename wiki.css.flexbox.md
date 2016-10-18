@@ -28,6 +28,13 @@ To make the modifications of the skin, we use flexbox. You can see in the css co
 
 Posteriorment vam inserta dos div que en permetien ellaçar-los amb el css per tal de que els resultat es visualitzessin:
 
+    ```php
+    echo '<div class="container">';
+    ```
+    ```php
+    require_once('lib/autoloader.php');
+    ```
+
   
     ```php
     echo '<div class="container">';
