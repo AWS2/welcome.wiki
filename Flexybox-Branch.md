@@ -47,7 +47,6 @@ Este código centra los elementos imagen en el cuerpo de la página y la propied
         display: -webkit-flex;
         display: flex;
         -webkit-justify-content: center;
-        float: center;
         width: 100%;
         height: 100%;
         background-color: white;
