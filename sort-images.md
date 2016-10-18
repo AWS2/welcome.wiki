@@ -8,6 +8,7 @@ Lo primero de todo fue crear un par de botones para las funcionalidades:
 ```
 
 Y después asignamos con javascript las funciones al hacer click en los botones, la primera ordena con case sensitive que es como viene por defecto la página y la segunda con case insensitive:
+
 ```javascript
     <script type="text/javascript">
        document.getElementById("sensitive").onclick = function () {
@@ -23,6 +24,7 @@ Y después asignamos con javascript las funciones al hacer click en los botones,
 ```
 
 Ahora solo nos queda indicar como mostrar las imágenes antes de mostrarlas por el foreach, en caso de que hayamos seleccionado case insensitive, order será alpha y entrará en la condicion del if que realiza la ordenacion: 
+
 ```php
     <ul>
     <?php
@@ -48,4 +50,5 @@ Ahora solo nos queda indicar como mostrar las imágenes antes de mostrarlas por 
     ?>
     </ul>
 ```
+
 **Daniel Mojonero y Aitor Poncelas**
