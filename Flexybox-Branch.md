@@ -54,6 +54,11 @@ Este código centra los elementos imagen en el cuerpo de la página y la propied
         flex-wrap: wrap;
     }
 
+```
+
+
+```css
+
 .flex-item {
     background-color: #99ccff;
     width: 22%;    
