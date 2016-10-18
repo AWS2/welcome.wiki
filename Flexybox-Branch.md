@@ -1,7 +1,7 @@
 Add flexbox css
 La mejora que hemos realizado sobre el proyecto welcome ha sido dar una apariencia más atractiva mediante el uso de la propiedad flexbox de css3.
 
-Para ello, hemos incluido tres linea de codigo en el index.php, para indicar sobre que fichero se debia extraer la información sobre el style encontramos la rimera linea <link.... href="flexbox.css"....></link>. En ella indicamos que archivo contendra las propiedades que dan la nueva imagen al index.php. Las otras dos lineas encierran parte del codigo en 'div' a los cuales asignamos las clases a las que perteneceran. Esto será necesario para poder referirnos a estas partes del codigo en el fichero flexbox.css. (Todas las lineas modificadas las encontramos resaltadas en negrita).
+Para ello, hemos incluido tres linea de codigo en el index.php, para indicar sobre que fichero se debia extraer la información sobre el style encontramos la rimera linea <link.... href="flexbox.css"....></link>. En ella indicamos que archivo contendra las propiedades que dan la nueva imagen al index.php. Las otras dos lineas encierran parte del codigo en 'div' a los cuales asignamos las clases a las que perteneceran. Esto será necesario para poder referirnos a estas partes del codigo en el fichero flexbox.css. (Todas las lineas modificadas las encontramos resaltadas en **negrita).**
 
  ```php
     <!DOCTYPE html>
