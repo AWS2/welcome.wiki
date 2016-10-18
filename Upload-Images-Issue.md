@@ -1,6 +1,6 @@
-Our issue was to upload images.
+Our issue was to upload images. We chose it because we thought it could be fun to do it.
 
-First of all we create a form on `index.php`: 
+First of all we create a form on `index.php` in order to allow users to upload the images into the website: 
 
 ```html
 <form action="upload-image.php" method="POST" enctype="multipart/form-data">
