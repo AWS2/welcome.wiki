@@ -12,7 +12,7 @@ All new lines have been highlighted with bold.
     <!DOCTYPE html>
     <html lang="en">
     <head>
-    __<link rel="STYLESHEET" type="text/css" href="flexbox.css"></link>__
+    **<link rel="STYLESHEET" type="text/css" href="flexbox.css"></link>**
     <meta charset="UTF-8">
     <title>Document</title>
     </head>
@@ -22,21 +22,21 @@ All new lines have been highlighted with bold.
       <?php
 
 
-      __echo "<div class='flex-container'>";__
+      **echo "<div class='flex-container'>"**;
 
       $imgs = scandir("./img",SCANDIR_SORT_ASCENDING);
       foreach( $imgs as $img ) {   
         if( substr($img,-3)=="jpg" ) {
             $name = substr($img,0,-4);
-               __echo "<div class='flex-item'>";__
+               **echo "<div class='flex-item'>"**;
                 echo "<a href='profile/$name.html'>\n";
                 echo "<img src='img/$img' width='130'><br/>\n";
                 echo $name."</a>";
-               __echo "</div>";__
+               **echo "</div>"**;
                 echo "<br/><br/>\n\n";
           }
       }
-      __echo "</div>";__
+      **echo "</div>"**;
        ?>
     </ul>
     </body>
