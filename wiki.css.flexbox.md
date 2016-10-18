@@ -28,21 +28,31 @@ To make the modifications of the skin, we use flexbox. You can see in the css co
 
 Posteriorment vam inserta dos div que en permetien ellaçar-los amb el css per tal de que els resultat es visualitzessin:
 
-    ```php
-    echo '<div class="container">';
-    ```
-    ```php
-    require_once('lib/autoloader.php');
-    ```
 
-  
-    ```php
-    echo '<div class="container">';
+#### PHP >= 5.3 without composer
+  1. You need only **composer** folder. To get it clone repo:
+
+    ``` sh
+    $ git clone https://github.com/pubnub/php.git ./pubnub-php
     ```
 
-  echo '\<div class="item">';
-
+  2. Copy **composer/lib** folder to your project and include **autoloader.php** file.
+  3. Require autoloader.php:
 
     ```php
     require_once('lib/autoloader.php');
     ```
+
+#### PHP >= 5.3 with composer
+  1. Add **pubnub** package to your composer.json file:
+
+    ``` json
+    {
+        "require": {
+            "pubnub/pubnub": "3.8.*"
+        }
+    }
+    ```
+  2. Run ```composer install``` from command line
+
+### PHP API
