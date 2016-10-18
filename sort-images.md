@@ -17,7 +17,8 @@ Y después asignamos con javascript las funciones al hacer click en los botones,
        document.getElementById("insensitive").onclick = function () {
             location.href = "index.php?order=alpha";
        };
-    </script>javascript```
+    </script>
+```
 
 Ahora solo nos queda indicar como mostrar las imágenes antes de mostrarlas por el foreach, en caso de que hayamos seleccionado case insensitive, order será alpha y entrará en la condicion del if que realiza la ordenacion: 
 
