@@ -1,26 +1,26 @@
 Añadimos el formulario al `index.php`: 
 
-`<form action="upload-image.php" method="POST" enctype="multipart/form-data">
+    <form action="upload-image.php" method="POST" enctype="multipart/form-data">
         <label for="imagen">Imagen:</label>
         <input type="file" name="imagen" id="imagen" />
         <input type="submit" name="subir" value="Subir"/>
-</form>`
+    </form>
 
 Y creamos el archivo `upload-image.php` con el siguiente codigo:
 
-`
-<?php
-//comprobamos si ha ocurrido un error
-if ($_FILES["imagen"]["error"] > 0){
-	echo "Ha ocurrido un error.";
-} else {
-	//ahora vamos a verificar si el tipo de archivo es un tipo de imagen permitido.
-	//y que el tamano del archivo no exceda los 100kb
-	$permitidos = array("image/jpg", "image/jpeg", "image/gif", "image/png");
-	$limite_kb = 100;
 
-	if (in_array($_FILES['imagen']['type'], $permitidos) && $_FILES['imagen']['size'] <= $limite_kb * 1024){
-		//esta es la ruta donde copiaremos la imagen
+    <?php
+    //comprobamos si ha ocurrido un error
+    if ($_FILES["imagen"]["error"] > 0){
+    	echo "Ha ocurrido un error.";
+    } else {
+    	//ahora vamos a verificar si el tipo de archivo es un tipo de imagen permitido.
+    	//y que el tamano del archivo no exceda los 100kb
+    	$permitidos = array("image/jpg", "image/jpeg", "image/gif", "image/png");
+    	$limite_kb = 100;
+    
+    	if (in_array($_FILES['imagen']['type'], $permitidos) && $_FILES['imagen']['size'] <= $limite_kb * 1024){
+    		//esta es la ruta donde copiaremos la imagen
 		//recuerden que deben crear un directorio con este mismo nombre
 		//en el mismo lugar donde se encuentra el archivo subir.php
 		$ruta = "./img/" . $_FILES['imagen']['name'];
@@ -42,6 +42,6 @@ if ($_FILES["imagen"]["error"] > 0){
 		}
 	} else {
 		echo "Archivo no permitido, es un tipo de archivo prohibido o excede el tamaño de $limite_kb Kilobytes";
-	}
-}
-?>`
+    	}
+    }
+    ?>
