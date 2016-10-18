@@ -39,6 +39,8 @@ Para ello, hemos incluido tres linea de codigo en el index.php, para indicar sob
 ```
 En el fichero flexbox.css es donde encontramos la propiedades que ahora dan formato a nuestro index.php. Las lineas de codigo que componen este fichero css son las que explicaremos a continuación:
 
+
+Este código centra los elementos imagen en el cuerpo de la página y la propiedad **flex-wrap** provoca que al no caber los elementos si se reduce la pantalla se iran recolocando en la parte inferior, de manera que se adapata al dispositivo donde está ejecutando el código.
 ```css
     .flex-container {
         display: -webkit-flex;
