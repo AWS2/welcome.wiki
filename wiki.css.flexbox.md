@@ -31,3 +31,6 @@ Posteriorment vam inserta dos div que en permetien ellaçar-los amb el css per t
 ```php
 echo '<div class="container">';
 ```
+```php
+echo '<div class="item">';
+```
