@@ -88,14 +88,14 @@ y le da un padding interior de 5%.
     order: -1;
 }
 ```
-
+Alinea el texto en el interior de la etiqueta h1 en el centro.
 ```css
  h1{
 	text-align: center;
  }
 
 ```
-
+Formatea el cuerpo de la página con un color de fonde y un color de texto.
 ```css
  body{
 	background-color: #99ccff;
