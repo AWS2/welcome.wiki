@@ -1,13 +1,18 @@
-Add flexbox css
-La mejora que hemos realizado sobre el proyecto welcome ha sido dar una apariencia más atractiva mediante el uso de la propiedad flexbox de css3.
+#Add flexbox css#
 
-Para ello, hemos incluido tres linea de codigo en el index.php, para indicar sobre que fichero se debia extraer la información sobre el style encontramos la rimera linea <link.... href="flexbox.css"....></link>. En ella indicamos que archivo contendra las propiedades que dan la nueva imagen al index.php. Las otras dos lineas encierran parte del codigo en 'div' a los cuales asignamos las clases a las que perteneceran. Esto será necesario para poder referirnos a estas partes del codigo en el fichero flexbox.css. (Todas las lineas modificadas las encontramos resaltadas en negrita).
+The development made on the ‘welcome’ project have been to improve the look&feel using the css flexblox property.
+
+To achieve this purpose, we added three new tags on the index.php file. First one is the tag <link.... href="flexbox.css"....></link> that includes new properties for the new look&feel. 
+
+The other two are “div” to wrap the code that will be manipulate by the css properties. This new divs are necessary to be referenced on the css file.
+
+All new lines have been highlighted with bold.
 
  ```php
     <!DOCTYPE html>
     <html lang="en">
     <head>
-    <link rel="STYLESHEET" type="text/css" href="flexbox.css"></link>
+    **<link rel="STYLESHEET" type="text/css" href="flexbox.css"></link>**
     <meta charset="UTF-8">
     <title>Document</title>
     </head>
@@ -17,30 +22,30 @@ Para ello, hemos incluido tres linea de codigo en el index.php, para indicar sob
       <?php
 
 
-      echo "<div class='flex-container'>";
+      **echo "<div class='flex-container'>";**
 
       $imgs = scandir("./img",SCANDIR_SORT_ASCENDING);
       foreach( $imgs as $img ) {   
         if( substr($img,-3)=="jpg" ) {
             $name = substr($img,0,-4);
-                echo "<div class='flex-item'>";
+               ** echo "<div class='flex-item'>";**
                 echo "<a href='profile/$name.html'>\n";
                 echo "<img src='img/$img' width='130'><br/>\n";
                 echo $name."</a>";
-                echo "</div>";
+               ** echo "</div>";**
                 echo "<br/><br/>\n\n";
           }
       }
-      echo "</div>";
+      **echo "</div>";**
        ?>
     </ul>
     </body>
     </html>
 ```
-En el fichero flexbox.css es donde encontramos la propiedades que ahora dan formato a nuestro index.php. Las lineas de codigo que componen este fichero css son las que explicaremos a continuación:
 
+The goal of the new styles are to align the image elements in the center, to add 22% width and add padding to each block and the picture contained. 
 
-Este código centra los elementos imagen en el cuerpo de la página y la propiedad **flex-wrap** provoca que, al no caber los elementos al reducir la pantalla, se iran recolocando en la parte inferior, de manera que se adapata al dispositivo donde está ejecutando el código.
+When the element doesn’t fit on the screen, the flex-wrap property makes the next element to jump under the current one to adapt the content to the screen of our device.
 
 ```css
     .flex-container {
@@ -54,13 +59,6 @@ Este código centra los elementos imagen en el cuerpo de la página y la propied
         flex-wrap: wrap;
     }
 
-```
-
-Esta clase proporciona una anchura de un 22%, le da margenes a cada bloque con su foto y alinea su contenido
-en el centro
-
-```css
-
 .flex-item {
     background-color: #99ccff;
     width: 22%;    
@@ -70,8 +68,8 @@ en el centro
 
 }
 ```
-Esta clase le proporciona una anchura del 80% de su contenido padre,que es la clase flex-item
-y le da un padding interior de 5%.
+This class sets the widht at 80% and padding at 5% of the image inside of the flex-item class.
+
 
 ```css
 .flex-item img {
@@ -82,14 +80,14 @@ y le da un padding interior de 5%.
 }
 ```
 
-Alinea el texto en el interior de la etiqueta h1 en el centro.
+Alingment the text in the center
 ```css
  h1{
 	text-align: center;
  }
 
 ```
-Formatea el cuerpo de la página con un color de fondo y un color de texto.
+Sets background color and text color
 ```css
  body{
 	background-color: #99ccff;
