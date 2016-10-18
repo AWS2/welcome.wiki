@@ -25,8 +25,10 @@ Y después asignamos con javascript las funciones al hacer click en los botones,
 
 Ahora solo nos queda indicar como mostrar las imágenes antes de mostrarlas por el foreach, en caso de que hayamos seleccionado case insensitive, order será alpha y entrará en la condicion del if que realiza la ordenacion: 
 
-```phtml
+```html
     <ul>
+```
+```php
     <?php
        $imgs = scandir("./img",SCANDIR_SORT_ASCENDING);
     
@@ -48,6 +50,8 @@ Ahora solo nos queda indicar como mostrar las imágenes antes de mostrarlas por 
             }
         }
     ?>
+```
+```html
     </ul>
 ```
 
