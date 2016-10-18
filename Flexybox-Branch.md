@@ -89,7 +89,7 @@ Alinea el texto en el interior de la etiqueta h1 en el centro.
  }
 
 ```
-Formatea el cuerpo de la página con un color de fonde y un color de texto.
+Formatea el cuerpo de la página con un color de fondo y un color de texto.
 ```css
  body{
 	background-color: #99ccff;
