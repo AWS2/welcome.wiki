@@ -6,7 +6,7 @@ Para ello, hemos incluido tres linea de codigo en el index.php, para indicar sob
  <!DOCTYPE html>
     <html lang="en">
     <head>
-    **<link rel="STYLESHEET" type="text/css" href="flexbox.css"></link>**
+    <link rel="STYLESHEET" type="text/css" href="flexbox.css"></link>
     <meta charset="UTF-8">
     <title>Document</title>
     </head>
