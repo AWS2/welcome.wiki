@@ -1,6 +1,6 @@
 Our issue was to upload images. We chose it because we thought it could be fun to do it.
 
-First of all we create a form on `index.php` in order to allow users to upload the images into the website: 
+First of all we created a form on `index.php` in order to allow users to upload the images into the website: 
 
 ```html
 <form action="upload-image.php" method="POST" enctype="multipart/form-data">
@@ -10,7 +10,7 @@ First of all we create a form on `index.php` in order to allow users to upload t
 </form> 
 ```
 
-Later we create the `upload-image.php` file with the following code:
+Later we created the `upload-image.php` file with the following code:
 
 ```php
 <?php
