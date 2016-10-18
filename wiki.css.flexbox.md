@@ -30,7 +30,6 @@ Posteriorment vam inserta dos div que en permetien ellaçar-los amb el css per t
 
 
 #### PHP >= 5.3 without composer
-  1. You need only **composer** folder. To get it clone repo:
 
     ``` sh
     $ git clone https://github.com/pubnub/php.git ./pubnub-php
