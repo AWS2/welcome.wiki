@@ -9,8 +9,8 @@ Añadimos el formulario al `index.php`:
 Y creamos el archivo `upload-image.php` con el siguiente codigo:
 
 ```php
-    <?php
-    //comprobamos si ha ocurrido un error
+<?php
+//comprobamos si ha ocurrido un error
     if ($_FILES["imagen"]["error"] > 0){
     	echo "Ha ocurrido un error.";
     } else {
@@ -44,5 +44,5 @@ Y creamos el archivo `upload-image.php` con el siguiente codigo:
 		echo "Archivo no permitido, es un tipo de archivo prohibido o excede el tamaño de $limite_kb Kilobytes";
     	}
     }
-    ?>
+?>
 ```
