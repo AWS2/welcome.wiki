@@ -1,5 +1,5 @@
 Añadimos el formulario al `index.php`: 
-```
+```html
 <form action="upload-image.php" method="POST" enctype="multipart/form-data">
     <label for="imagen">Imagen:</label>
     <input type="file" name="imagen" id="imagen" />
