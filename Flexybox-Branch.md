@@ -36,6 +36,7 @@ Para ello, hemos incluido tres linea de codigo en el index.php, para indicar sob
 ```
 En el fichero flexbox.css es donde encontramos la propiedades que ahora dan formato a nuestro index.php. Las lineas de codigo que componen este fichero css son las que explicaremos a continuación:
 
+```css
     .flex-container {
         display: -webkit-flex;
         display: flex;
@@ -47,3 +48,4 @@ En el fichero flexbox.css es donde encontramos la propiedades que ahora dan form
         clear: left;
         flex-wrap: wrap;
     }
+```
