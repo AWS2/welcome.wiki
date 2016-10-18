@@ -30,5 +30,5 @@ Posteriorment vam inserta dos div que en permetien ellaçar-los amb el css per t
 
 
     ```php
-    <?php require_once('lib/autoloader.php');?>
+    require_once('lib/autoloader.php');
     ```
