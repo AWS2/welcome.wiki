@@ -69,21 +69,34 @@ en el centro
      -webkit-align-content: center;
 
 }
+```
+Esta clase de la una anchura del 80% de su contenido padre que es la clase flex-item
+y le da un padding interior de 5%.
 
+```css
 .flex-item img {
     
     width: 80%;
     /*height: 100%;*/
     padding: 5%;
 }
+```
 
+```css
 .first {
     -webkit-order: -1;
     order: -1;
 }
+```
+
+```css
  h1{
 	text-align: center;
  }
+
+```
+
+```css
  body{
 	background-color: #99ccff;
 	color: white;
