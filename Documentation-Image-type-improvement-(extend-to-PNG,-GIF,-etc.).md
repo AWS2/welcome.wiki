@@ -1,4 +1,4 @@
-En el nostre projecte hem hagut de modificar el codi perquè pugui agafar imatges png i gif. Per poder fer això hem modificat el if i hem afegit un or amb la funció substr amb l'extensions png i gif tant com si l'extensió està en minúscules com si està en majúscules.
+En el nostre projecte hem hagut de modificar el codi perquè pugui agafar imatges png i gif. Per poder fer això hem modificat el **if** i hem afegit un **or** amb la funció **substr** amb l'extensions **png** i **gif** tant com si l'extensió està en minúscules com si està en majúscules.
 
 ```
 <?php
