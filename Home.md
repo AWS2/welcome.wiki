@@ -1,8 +1,20 @@
-Welcome to the welcome wiki!
+Buenas Enric,
 
-A first approach to GitHub for AWS2 students as code writers.
+Prevision:
+Crear subcarpetas en las que almacenan las imagenes seleccionadas en cada una, que puedes cambiar el nombre tanto de las carpetas como de las imagenes (sin que se desconfigure el codigo).
 
-Please contribute at least with one line:
+Codigo:
 
-* My picture was taken UNDER the water ;) it was a waterproof camera (really cheap but effective!)
-* ...please add some more...
+<?php
+		$dir = opendir("img");
+		$arxiu = readdir($dir);
+		
+			while( $arxiu!==false )
+			{
+				if($arxiu!='..' && $arxiu!= '.'){
+				echo '<OPTION value="'.$arxiu.'">'.$arxiu.'</option>';
+			}
+				$arxiu = readdir($dir);
+			}
+		closedir($dir);
+?>
