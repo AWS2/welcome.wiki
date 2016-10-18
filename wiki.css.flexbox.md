@@ -10,6 +10,16 @@ At the beginning, we don't found any information and we don't know how to start 
 To make the modifications of the skin, we use flexbox. You can see in the css code that we use some specifics tags, we can modify code to our liking the appearence of the web
 
 
+```css
+.container{
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: space-around;
+	display: -webkit-flex;
+    width: 400px;
+    height: 250px;
+    }
+```
 .container{
 	display: flex;
 	flex-wrap: wrap;
