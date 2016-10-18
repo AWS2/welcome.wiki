@@ -8,7 +8,9 @@ Codigo:
 - Con esta parte del codigo lo que creamos es un desplegable para escoger la carpeta que queremos abrir para mirar las imagenes.
 
 FORM action='index.php' method='post'
+
 SELECT name="carpeta"
+
 <?php
 		$dir = opendir("img");
 		$arxiu = readdir($dir);
@@ -22,6 +24,7 @@ SELECT name="carpeta"
 			}
 		closedir($dir);
 ?>
+
 /SELECT
 
 - Con este INPUT logramos hacer el boton para enviar al codigo, cual es la carpreta seleccionada para que se abra.
