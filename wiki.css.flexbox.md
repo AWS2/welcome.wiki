@@ -7,7 +7,8 @@ At the beginning, we don't found any information and we don't know how to start 
 
 ###2- Code modification
 
-Per realitzar la modificació de la la aparença vam utilitzar el flexbox com es pot veure en el codi css que utilitzant alguns tags específics del codi ens permetia modificar al nostre gust el visionat de la web:
+To make the modifications of the skin, we use flexbox. You can see in the css code that we use some specifics tags, we can modify code to our liking the appearence of the web
+
 
 .container{
 	display: flex;
