@@ -1,4 +1,7 @@
-Añadimos el formulario al `index.php`: 
+Our issue was to upload images.
+
+First of all we create a form on `index.php`: 
+
 ```html
 <form action="upload-image.php" method="POST" enctype="multipart/form-data">
     <label for="imagen">Imagen:</label>
@@ -6,7 +9,8 @@ Añadimos el formulario al `index.php`:
     <input type="submit" name="subir" value="Subir"/>
 </form> 
 ```
-Y creamos el archivo `upload-image.php` con el siguiente codigo:
+
+Later we create the `upload-image.php` file with the following code:
 
 ```php
 <?php
