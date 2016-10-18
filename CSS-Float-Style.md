@@ -2,10 +2,10 @@ On the one hand, we added divs to index.php for create a block of code that has 
 
 ***echo " div class='float' ";***
 
-***echo "</div>";***
+***echo "/div";***
 
 
-ul
+<ul>
 
        ?php
 	       $imgs = scandir("./img",SCANDIR_SORT_ASCENDING);
