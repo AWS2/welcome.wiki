@@ -1,6 +1,6 @@
 ```php
 
- <h1>AWS2 Matrix World</h1>
+<h1>AWS2 Matrix World</h1>
  
 <table>
 <table style="border: 2px solid red;">
