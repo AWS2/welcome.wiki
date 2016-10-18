@@ -23,11 +23,11 @@ Para ello, hemos incluido tres linea de codigo en el index.php, para indicar sob
                 echo "<a href='profile/$name.html'>\n";
                 echo "<img src='img/$img' width='130'><br/>\n";
                 echo $name."</a>";
-            **echo "</div>";
+            **echo "</div>";**
             echo "<br/><br/>\n\n";
           }
       }
-      **echo "</div>";
+      **echo "</div>";**
        ?>
     </ul>
     </body>
