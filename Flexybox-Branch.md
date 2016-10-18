@@ -17,7 +17,7 @@ Para ello, hemos incluido tres linea de codigo en el index.php, para indicar sob
       <?php
 ```
 
-     ** echo "<div class='flex-container'>";**
+     **echo "<div class='flex-container'>";**
 ```php
       $imgs = scandir("./img",SCANDIR_SORT_ASCENDING);
       foreach( $imgs as $img ) {   
