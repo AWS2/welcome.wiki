@@ -3,23 +3,25 @@ Prevision: Crear subcarpetas en las que almacenan las imagenes seleccionadas en 
 Codigo:
 
 Con esta parte del codigo lo que creamos es un desplegable para escoger la carpeta que queremos abrir para mirar las imagenes.
-FORM action='index.php' method='post'
+```
+<FORM action='index.php' method='post'>
+<SELECT name="carpeta">
 
-SELECT name="carpeta"
-
-<?php $dir = opendir("img"); $arxiu = readdir($dir);
-
-        while( $arxiu!==false )
-
-            if($arxiu!='..' && $arxiu!= '.'){
-            echo '<OPTION value="'.$arxiu.'">'.$arxiu.'</option>';
-
-            $arxiu = readdir($dir);
-
-    closedir($dir);
+<?php
+		$dir = opendir("img");
+		$arxiu = readdir($dir);
+		
+			while( $arxiu!==false )
+			{
+				if($arxiu!='..' && $arxiu!= '.'){
+				echo '<OPTION value="'.$arxiu.'">'.$arxiu.'</option>';
+			}
+				$arxiu = readdir($dir);
+			}
+		closedir($dir);
 ?>
-
-/SELECT
+</SELECT>
+```
 
 Con este INPUT logramos hacer el boton para enviar al codigo, cual es la carpreta seleccionada para que se abra.
 INPUT type="submit" value="abrir carpeta"/
