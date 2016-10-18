@@ -1,14 +1,14 @@
 Añadimos el formulario al `index.php`: 
 ```html
 <form action="upload-image.php" method="POST" enctype="multipart/form-data">
-        <label for="imagen">Imagen:</label>
-        <input type="file" name="imagen" id="imagen" />
-        <input type="submit" name="subir" value="Subir"/>
+    <label for="imagen">Imagen:</label>
+    <input type="file" name="imagen" id="imagen" />
+    <input type="submit" name="subir" value="Subir"/>
 </form> 
 ```
 Y creamos el archivo `upload-image.php` con el siguiente codigo:
 
-
+```php
     <?php
     //comprobamos si ha ocurrido un error
     if ($_FILES["imagen"]["error"] > 0){
@@ -45,3 +45,4 @@ Y creamos el archivo `upload-image.php` con el siguiente codigo:
     	}
     }
     ?>
+```
