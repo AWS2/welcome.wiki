@@ -14,16 +14,16 @@ Para ello, hemos incluido tres linea de codigo en el index.php, para indicar sob
       <h1>AWS2 Matrix World</h1>
       <ul>
       <?php
-      **echo "<div class='flex-container'>";**
+      echo "<div class='flex-container'>";
       $imgs = scandir("./img",SCANDIR_SORT_ASCENDING);
       foreach( $imgs as $img ) {   
         if( substr($img,-3)=="jpg" ) {
             $name = substr($img,0,-4);
-            **echo "<div class='flex-item'>";**
+            echo "<div class='flex-item'>";
                 echo "<a href='profile/$name.html'>\n";
                 echo "<img src='img/$img' width='130'><br/>\n";
                 echo $name."</a>";
-            **echo "</div>";**
+            echo "</div>";
             echo "<br/><br/>\n\n";
           }
       }
