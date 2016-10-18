@@ -10,7 +10,7 @@ First of all we created a form on `index.php` in order to allow users to upload 
 </form> 
 ```
 
-Later we created the `upload-image.php` file with the following code:
+Later we created the `upload-image.php` file with the following code to let the magic happens:
 
 ```php
 <?php
