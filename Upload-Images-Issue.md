@@ -4,7 +4,7 @@ Añadimos el formulario al `index.php`:
         <label for="imagen">Imagen:</label>
         <input type="file" name="imagen" id="imagen" />
         <input type="submit" name="subir" value="Subir"/>
-    </form>
+    </form> 
 
 Y creamos el archivo `upload-image.php` con el siguiente codigo:
 
