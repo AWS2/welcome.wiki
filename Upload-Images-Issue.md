@@ -10,7 +10,7 @@ Y creamos el archivo `upload-image.php` con el siguiente codigo:
 
 ```php
 <?php
-//comprobamos si ha ocurrido un error
+    //comprobamos si ha ocurrido un error
     if ($_FILES["imagen"]["error"] > 0){
     	echo "Ha ocurrido un error.";
     } else {
