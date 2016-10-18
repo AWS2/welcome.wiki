@@ -1,6 +1,8 @@
-Prevision: Crear subcarpetas en las que almacenan las imagenes seleccionadas en cada una, que puedes cambiar el nombre tanto de las carpetas como de las imagenes (sin que se desconfigure el codigo).
+###1-Prevision: 
+Crear subcarpetas en las que almacenan las imagenes seleccionadas en cada una, que puedes cambiar el nombre tanto de las carpetas como de las imagenes (sin que se desconfigure el codigo).
 
-Codigo: Con esta parte del codigo lo que creamos es un desplegable para escoger la carpeta que queremos abrir para mirar las imagenes.
+###1-Codigo: 
+Con esta parte del codigo lo que creamos es un desplegable para escoger la carpeta que queremos abrir para mirar las imagenes.
 ```html
 <FORM action='index.php' method='post'>
 <SELECT name="carpeta">
