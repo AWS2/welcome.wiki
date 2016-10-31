@@ -14,6 +14,9 @@ Once we created our new repository we have been doing scroll to Settings and we 
 ##Branch aws2-18-patch-1 
 Encontramos el archivo index.html traducido con un pequeño resumen y traduccion de cada uno de los proyectos. // 
 We found the index.html file translated with a short summary and translation of each of the projects.
+
+
+##Traducciones realizadas en index.html
 ```
 <ul>
 <li>                                             
