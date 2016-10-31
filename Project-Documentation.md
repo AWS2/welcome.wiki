@@ -14,7 +14,7 @@ Once we created our new repository we have been doing scroll to Settings and we 
 ##Branch aws2-18-patch-1 
 Encontramos el archivo index.html traducido con un pequeño resumen y traduccion de cada uno de los proyectos. // 
 We found the index.html file translated with a short summary and translation of each of the projects.
-
+```
 <ul>
 <li>                                             
 <p>Display images in CSS-flexbox style: Mostrar imágenes en un estilo CSS en cajas flexibles a ellas.</p>
@@ -32,3 +32,4 @@ We found the index.html file translated with a short summary and translation of 
 </ul>
 </li>
 </ul>
+```
